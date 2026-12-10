@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- ChromaNote dark Dock variation: retains the classic filled purple-to-cyan
+       document, with a lighter navy tile and restrained edge to remain
+       recognizable against the near-black macOS Dock at small sizes.
+       The original app-icon.svg remains unchanged for favicon/iOS usage. -->
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#3A4D74"/><stop offset=".55" stop-color="#293D60"/><stop offset="1" stop-color="#192B4A"/></linearGradient>
+    <linearGradient id="page" x1="2%" y1="8%" x2="97%" y2="93%"><stop stop-color="#8780FA"/><stop offset=".42" stop-color="#669AF4"/><stop offset=".78" stop-color="#4ACAF2"/><stop offset="1" stop-color="#5CE8ED"/></linearGradient>
+    <linearGradient id="fold" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#D5E1FF"/><stop offset="1" stop-color="#99E8F5"/></linearGradient>
+    <clipPath id="macOSIconMask"><rect x="35" y="35" width="954" height="954" rx="201"/></clipPath>
+  </defs>
+  <!-- macOS supplies no automatic iOS-style mask; preserve the native rounded tile. -->
+  <g clip-path="url(#macOSIconMask)">
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <!-- One subtle offset shadow; no blurred halo or doubled perimeter. -->
+  <path d="M318 170H627Q639 170 648 180L786 318Q797 330 797 344V781Q797 857 721 857H318Q242 857 242 781V246Q242 170 318 170Z" transform="translate(8 10)" fill="#020B1B" opacity=".23"/>
+  <path d="M318 170H627Q639 170 648 180L786 318Q797 330 797 344V781Q797 857 721 857H318Q242 857 242 781V246Q242 170 318 170Z" fill="url(#page)" stroke="#9CEBFC" stroke-opacity=".30" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Fold edge is defined by one dark seam and one clean triangular face. -->
+  <path d="M642 176V292Q642 335 688 335H790Z" fill="url(#fold)"/>
+  <path d="M642 179V291Q642 335 688 335H788" fill="none" stroke="#1D4466" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Evenly spaced text marks; first two aligned, last intentionally shorter. -->
+  <path d="M354 463H682M354 555H682M354 647H614" fill="none" stroke="#183860" stroke-width="29" stroke-linecap="round"/>
+  <!-- A subtle rim outlines the square in Dark Dock mode; avoid neon/glow. -->
+  <rect x="36" y="36" width="952" height="952" rx="200" fill="none" stroke="#85AFF4" stroke-opacity=".25" stroke-width="8"/>
+  </g>
+</svg>
