@@ -71,3 +71,24 @@ nav a:hover,footer a:hover,.download-meta a:hover,.paper a:hover,.companion a:ho
 .availability { color:var(--muted); }
 .download-meta { margin:5px 0 0; font-size:12px; color:var(--muted); }
 .download-meta a,.paper a,.companion a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+
+/* Restrained product-site accents; no changes to the legacy editor. */
+body.editor { background: radial-gradient(ellipse 660px 420px at 50% 120px,rgba(90,117,211,.105),transparent 78%),var(--paper); }
+.color-example { width:min(100%,740px); margin:0 auto; background:linear-gradient(150deg,#172233,#111a27); border:1px solid var(--line); border-radius:10px; box-shadow:0 14px 36px #080d1626; overflow:hidden; }
+.color-example figcaption { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 12px; padding:12px 18px; border-bottom:1px solid var(--line); font-size:13px; font-weight:650; }
+.color-example figcaption span { font-size:12px; color:var(--muted); font-weight:400; }
+.example-lines { padding:16px 18px; font-family:ui-monospace,"SF Mono",Menlo,monospace; font-size:clamp(12px,2vw,14px); line-height:1.85; }
+.example-lines p { margin:0; }
+.keyword { font-weight:600; }
+.idea { color:#b8a5ff; } .todo { color:#f4bd76; } .note { color:#84d6ed; } .done { color:#a2d5ac; }
+.feature { display:flex; align-items:flex-start; gap:12px; }
+.feature-icon { width:21px; height:21px; flex:0 0 21px; margin-top:1px; color:var(--accent); }
+.feature-icon-2 { color:#b8a5ff; } .feature-icon-3 { color:#84d6ed; } .feature-icon-4 { color:#91b9ff; }
+.install-section { border-top:1px solid var(--line); padding:23px 0 25px; }
+.install-steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; list-style:none; counter-reset:steps; padding:0; margin:16px 0 12px; }
+.install-steps li { counter-increment:steps; position:relative; padding-left:31px; min-width:0; }
+.install-steps li::before { content:counter(steps); position:absolute; top:0; left:0; width:22px; height:22px; border:1px solid var(--line); color:var(--accent); background:var(--surface); border-radius:50%; display:grid; place-items:center; font-size:12px; }
+.install-steps strong { font-size:14px; font-weight:600; display:block; margin-bottom:3px; }
+.install-steps span,.compatibility { font-size:13px; color:var(--muted); display:block; }
+.compatibility { margin-bottom:0; }
+@media(max-width:560px) { .install-steps { grid-template-columns:1fr; gap:12px; } .example-lines { padding:12px 14px; overflow-wrap:anywhere; } .color-example figcaption { padding:10px 14px; } }
